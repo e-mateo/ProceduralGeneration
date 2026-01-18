@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f6e9d47a3c1cc04db591fd1ef9720c8, type: 3}
+  m_Name: PGS_Planet10_C
+  m_EditorClassIdentifier: 
+  density: 18
+  XOffsetRangeUnitCube: {x: -0.05, y: 0.05}
+  YOffsetRangeUnitCube: {x: -0.05, y: 0.05}
+  poissonSamplingClasses:
+    minDistSameClass: 1.5
+    minDistOtherClass: 0.5
+  tiltRange: {x: 0, y: 180}
+  minHeightPercent: 0.111
+  maxHeightPercent: 1
+  AllignToGroundNormal: 1
+  RotationOffsetMin: {x: 0, y: -180, z: 0}
+  RotationOffsetMax: {x: 0, y: 180, z: 0}
+  UseUniformSize: 1
+  UniformScaleOffsetMultMin: 2
+  UniformScaleOffsetMultMax: 3
+  ScaleOffsetMultMin: {x: 1, y: 1, z: 1}
+  ScaleOffsetMultMax: {x: 1, y: 1, z: 1}
+  Offset: {x: 0, y: 0, z: 0}
+  propMeshes:
+  - gameObject: {fileID: 1198013417640408, guid: ac1cc01cb5dbf5d4f869c403b38f8a21, type: 3}
+    mesh: {fileID: 4300000, guid: 29350d5dafe58194793aeaffb2c99ea8, type: 3}
+    material: {fileID: 2100000, guid: 99f05e9ed34776446a898a6e2eafde39, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.536
+  - gameObject: {fileID: 1451074748068950, guid: 29636f40562819649b730c52f1babbcb, type: 3}
+    mesh: {fileID: 4300000, guid: 9ff0ab7be26787c49a4748d4bfa19e47, type: 3}
+    material: {fileID: 2100000, guid: 99f05e9ed34776446a898a6e2eafde39, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.915
+  useNoise: 0
+  propsNoise: []
+  minNoiseValue: 0

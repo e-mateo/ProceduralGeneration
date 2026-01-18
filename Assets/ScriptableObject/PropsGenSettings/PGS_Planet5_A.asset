@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f6e9d47a3c1cc04db591fd1ef9720c8, type: 3}
+  m_Name: PGS_Planet5_A
+  m_EditorClassIdentifier: 
+  density: 119
+  XOffsetRangeUnitCube: {x: -0.1, y: 0.2}
+  YOffsetRangeUnitCube: {x: -0.1, y: 0.2}
+  poissonSamplingClasses:
+    minDistSameClass: 0.8
+    minDistOtherClass: 0.2
+  tiltRange: {x: 0, y: 45}
+  minHeightPercent: 0.01
+  maxHeightPercent: 0.137
+  AllignToGroundNormal: 0
+  RotationOffsetMin: {x: 0, y: -180, z: 0}
+  RotationOffsetMax: {x: 0, y: 180, z: 0}
+  UseUniformSize: 1
+  UniformScaleOffsetMultMin: 0.4
+  UniformScaleOffsetMultMax: 0.6
+  ScaleOffsetMultMin: {x: 0.1, y: 0.1, z: 0.1}
+  ScaleOffsetMultMax: {x: 0.2, y: 0.2, z: 0.2}
+  Offset: {x: 0, y: 0, z: 0}
+  propMeshes:
+  - gameObject: {fileID: 1210459693873458, guid: d8ebd34c38d3d0a40b5422c0fd136471, type: 3}
+    mesh: {fileID: 4300000, guid: fda5f0fbb824fb847a8635f96d681d0a, type: 3}
+    material: {fileID: 2100000, guid: eaced99e50210cd40ac0719cae139991, type: 2}
+    biomeID: 0
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 1
+  useNoise: 1
+  propsNoise:
+  - isActive: 1
+    noiseType: 0
+    noiseFilterType: 0
+    useFirstActiveLayerAsFilter: 0
+    nbOctave: 3
+    noiseOffset: {x: 8.29, y: 3, z: 2.73}
+    noiseStrenght: 1
+    noiseRoughness: 1
+    roughnessMultPerOctave: 1.5
+    noiseAmplitude: 1
+    amplitudeMultPerOctave: 1
+    minNoiseValue: 0
+    weightMultiplier: 0
+    voronoi_cellSize: 0
+    voronoi_inverse: 0
+  minNoiseValue: 1.2

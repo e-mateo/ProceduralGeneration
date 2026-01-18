@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f6e9d47a3c1cc04db591fd1ef9720c8, type: 3}
+  m_Name: PGS_Planet10_A
+  m_EditorClassIdentifier: 
+  density: 30
+  XOffsetRangeUnitCube: {x: -0.05, y: 0.1}
+  YOffsetRangeUnitCube: {x: -0.05, y: 0.1}
+  poissonSamplingClasses:
+    minDistSameClass: 1.5
+    minDistOtherClass: 0.3
+  tiltRange: {x: 0, y: 180}
+  minHeightPercent: 0
+  maxHeightPercent: 0.078
+  AllignToGroundNormal: 0
+  RotationOffsetMin: {x: -15, y: -180, z: -15}
+  RotationOffsetMax: {x: 15, y: 180, z: 15}
+  UseUniformSize: 1
+  UniformScaleOffsetMultMin: 5
+  UniformScaleOffsetMultMax: 6
+  ScaleOffsetMultMin: {x: 1, y: 1, z: 1}
+  ScaleOffsetMultMax: {x: 1, y: 1, z: 1}
+  Offset: {x: 0, y: 0, z: 0}
+  propMeshes:
+  - gameObject: {fileID: 1127315056602366, guid: 3a9df2c30188f10438112114dc22bae1, type: 3}
+    mesh: {fileID: 4300000, guid: 1115645f02362fc40a598fcdf0a09ba0, type: 3}
+    material: {fileID: 2100000, guid: 7a8b02b78b9ba2b46bf67cddab7b9947, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.5
+  - gameObject: {fileID: 1240686429475702, guid: da33a1bfeaaabaa4597896ca7003b785, type: 3}
+    mesh: {fileID: 4300000, guid: 44b03eaa872f141408d84aad99e0175f, type: 3}
+    material: {fileID: 2100000, guid: 7a8b02b78b9ba2b46bf67cddab7b9947, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.5
+  useNoise: 1
+  propsNoise:
+  - isActive: 1
+    noiseType: 2
+    noiseFilterType: 0
+    useFirstActiveLayerAsFilter: 0
+    nbOctave: 5
+    noiseOffset: {x: -6.97, y: 4.93, z: -1.64}
+    noiseStrenght: 1
+    noiseRoughness: 1
+    roughnessMultPerOctave: 1.5
+    noiseAmplitude: 1
+    amplitudeMultPerOctave: 0.8
+    minNoiseValue: 0
+    weightMultiplier: 0
+    voronoi_cellSize: 0
+    voronoi_inverse: 0
+  minNoiseValue: 1.6

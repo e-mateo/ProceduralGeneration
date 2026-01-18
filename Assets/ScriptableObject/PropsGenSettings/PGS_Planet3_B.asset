@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f6e9d47a3c1cc04db591fd1ef9720c8, type: 3}
+  m_Name: PGS_Planet3_B
+  m_EditorClassIdentifier: 
+  density: 20
+  XOffsetRangeUnitCube: {x: -0.2, y: 0.2}
+  YOffsetRangeUnitCube: {x: -0.2, y: 0.2}
+  poissonSamplingClasses:
+    minDistSameClass: 0
+    minDistOtherClass: 0
+  tiltRange: {x: 0, y: 100}
+  minHeightPercent: 0.309
+  maxHeightPercent: 0.526
+  AllignToGroundNormal: 1
+  RotationOffsetMin: {x: -10, y: -180, z: -10}
+  RotationOffsetMax: {x: 10, y: 180, z: 10}
+  UseUniformSize: 1
+  UniformScaleOffsetMultMin: 5
+  UniformScaleOffsetMultMax: 8
+  ScaleOffsetMultMin: {x: 0.1, y: 0.1, z: 0.1}
+  ScaleOffsetMultMax: {x: 0.2, y: 0.2, z: 0.2}
+  Offset: {x: 0, y: 0, z: 0}
+  propMeshes:
+  - gameObject: {fileID: 6044553919855530335, guid: 28f22d3d16442a14db3edfbe47bdb3f5, type: 3}
+    mesh: {fileID: 4300000, guid: 444c567cdf5dbb548861108ecae53204, type: 3}
+    material: {fileID: 2100000, guid: 24b3cf5e007db204db421522f1ec1592, type: 2}
+    biomeID: 0
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.257
+  - gameObject: {fileID: 1968185829952703210, guid: e95691d55c71c8a4198baac457c2ade7, type: 3}
+    mesh: {fileID: 4300000, guid: 716aa1302ba12d04289cac00ae054a73, type: 3}
+    material: {fileID: 2100000, guid: 24b3cf5e007db204db421522f1ec1592, type: 2}
+    biomeID: 0
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.615
+  - gameObject: {fileID: 5562685595893329586, guid: 46911e417871eda40be73f7195b66079, type: 3}
+    mesh: {fileID: 4300000, guid: fef53f08537c45b45b13802e05610943, type: 3}
+    material: {fileID: 2100000, guid: 24b3cf5e007db204db421522f1ec1592, type: 2}
+    biomeID: 0
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 1
+  useNoise: 1
+  propsNoise:
+  - isActive: 1
+    noiseType: 0
+    noiseFilterType: 0
+    useFirstActiveLayerAsFilter: 0
+    nbOctave: 4
+    noiseOffset: {x: 0, y: 0, z: 0}
+    noiseStrenght: 1
+    noiseRoughness: 1
+    roughnessMultPerOctave: 1.4
+    noiseAmplitude: 1
+    amplitudeMultPerOctave: 1
+    minNoiseValue: 0
+    weightMultiplier: 0
+    voronoi_cellSize: 0
+    voronoi_inverse: 0
+  minNoiseValue: 1.8

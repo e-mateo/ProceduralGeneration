@@ -1,0 +1,367 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47f75fe8e7599714b8cce1c9467a3cb2, type: 3}
+  m_Name: Planet8
+  m_EditorClassIdentifier: 
+  radius: 6
+  renderingSettings:
+    planetMaterial: {fileID: 2100000, guid: 8b45bab61d44aa04783df2874ed3e073, type: 2}
+    textureResolution: 50
+    texture: {fileID: 2800000, guid: 87362eb8e4bd60347a58224fcdddace7, type: 3}
+  biomesSettings:
+  - noisesSettings:
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 5
+      noiseOffset: {x: 393.17917, y: -599.4165, z: -279.60693}
+      noiseStrenght: 0.2459307
+      noiseRoughness: 0.91457725
+      roughnessMultPerOctave: 1.7799174
+      noiseAmplitude: 0.2656467
+      amplitudeMultPerOctave: 0.7026171
+      minNoiseValue: 0.39848018
+      weightMultiplier: 0.75724655
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 2
+      noiseOffset: {x: -166.60416, y: 459.964, z: 880.301}
+      noiseStrenght: 1.1759661
+      noiseRoughness: 0.95024097
+      roughnessMultPerOctave: 1.8264403
+      noiseAmplitude: 0.39969423
+      amplitudeMultPerOctave: 0.6411208
+      minNoiseValue: 0.38724327
+      weightMultiplier: 1.2002099
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 3
+      noiseOffset: {x: 54.936035, y: -26.61502, z: -38.840668}
+      noiseStrenght: 2.3577232
+      noiseRoughness: 0.8519112
+      roughnessMultPerOctave: 1.7976713
+      noiseAmplitude: 0.45904726
+      amplitudeMultPerOctave: 0.73025054
+      minNoiseValue: 0.30068406
+      weightMultiplier: 1.1034282
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    startHeight: 0
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.09831311, g: 0.21041921, b: 0.2953824, a: 1}
+      key1: {r: 0.984184, g: 0.09734358, b: 0.24888554, a: 1}
+      key2: {r: 0.2694178, g: 0.43202788, b: 0.8522619, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    oceanGradient:
+      serializedVersion: 2
+      key0: {r: 0.37415448, g: 0.39495403, b: 0.29819623, a: 1}
+      key1: {r: 0.066718824, g: 0.08317471, b: 0.23180178, a: 1}
+      key2: {r: 0.69295377, g: 0.37502986, b: 0.490349, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    tint: {r: 0, g: 0, b: 0, a: 0}
+    tintPercent: 0
+  - noisesSettings:
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 0
+      useFirstActiveLayerAsFilter: 1
+      nbOctave: 10
+      noiseOffset: {x: 25.468231, y: 400.6052, z: 360.48434}
+      noiseStrenght: 0.28478697
+      noiseRoughness: 0.6815922
+      roughnessMultPerOctave: 1.6562595
+      noiseAmplitude: 0.5907271
+      amplitudeMultPerOctave: 0.52402186
+      minNoiseValue: 0.406976
+      weightMultiplier: 0.6682513
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 0
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 8
+      noiseOffset: {x: 31.031982, y: -928.94653, z: 609.6044}
+      noiseStrenght: 1.308028
+      noiseRoughness: 0.51894855
+      roughnessMultPerOctave: 1.6912031
+      noiseAmplitude: 0.60196626
+      amplitudeMultPerOctave: 0.572114
+      minNoiseValue: 0.32633615
+      weightMultiplier: 0.6698915
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 1
+      nbOctave: 3
+      noiseOffset: {x: 468.22375, y: -817.369, z: -582.324}
+      noiseStrenght: 2.1573837
+      noiseRoughness: 0.84132683
+      roughnessMultPerOctave: 1.6493963
+      noiseAmplitude: 0.31421626
+      amplitudeMultPerOctave: 0.67602724
+      minNoiseValue: 0.4183597
+      weightMultiplier: 1.0269958
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    startHeight: 0.441
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.4793548, g: 0.7831875, b: 0.27863458, a: 1}
+      key1: {r: 0.54831177, g: 0.077781685, b: 0.85691106, a: 1}
+      key2: {r: 0.61329955, g: 0.3847384, b: 0.065980084, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    oceanGradient:
+      serializedVersion: 2
+      key0: {r: 0.37415448, g: 0.39495403, b: 0.29819623, a: 1}
+      key1: {r: 0.066718824, g: 0.08317471, b: 0.23180178, a: 1}
+      key2: {r: 0.69295377, g: 0.37502986, b: 0.490349, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    tint: {r: 0, g: 0, b: 0, a: 0}
+    tintPercent: 0
+  - noisesSettings:
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 1
+      nbOctave: 9
+      noiseOffset: {x: 314.33078, y: 790.9441, z: 41.410797}
+      noiseStrenght: 0.3898592
+      noiseRoughness: 0.7788664
+      roughnessMultPerOctave: 1.648874
+      noiseAmplitude: 0.5902672
+      amplitudeMultPerOctave: 0.5694282
+      minNoiseValue: 0.3807888
+      weightMultiplier: 0.88632023
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 0
+      useFirstActiveLayerAsFilter: 1
+      nbOctave: 9
+      noiseOffset: {x: 122.87842, y: 792.4557, z: 436.52722}
+      noiseStrenght: 1.306729
+      noiseRoughness: 0.8788234
+      roughnessMultPerOctave: 1.849491
+      noiseAmplitude: 0.61035013
+      amplitudeMultPerOctave: 0.59189224
+      minNoiseValue: 0.45219395
+      weightMultiplier: 1.1722977
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 7
+      noiseOffset: {x: -877.0287, y: -525.2876, z: -114.397675}
+      noiseStrenght: 2.4237678
+      noiseRoughness: 0.92034876
+      roughnessMultPerOctave: 1.7063665
+      noiseAmplitude: 0.7385816
+      amplitudeMultPerOctave: 0.60323846
+      minNoiseValue: 0.37373304
+      weightMultiplier: 1.4217794
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    startHeight: 0.72014594
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.6278712, g: 0.24028948, b: 0.87459207, a: 1}
+      key1: {r: 0.15069951, g: 0.6956461, b: 0.6499284, a: 1}
+      key2: {r: 0.016864182, g: 0.83850944, b: 0.9309387, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    oceanGradient:
+      serializedVersion: 2
+      key0: {r: 0.37415448, g: 0.39495403, b: 0.29819623, a: 1}
+      key1: {r: 0.066718824, g: 0.08317471, b: 0.23180178, a: 1}
+      key2: {r: 0.69295377, g: 0.37502986, b: 0.490349, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    tint: {r: 0, g: 0, b: 0, a: 0}
+    tintPercent: 0
+  biomeBlendSettings:
+    biomeNoiseSettings:
+      isActive: 1
+      noiseType: 0
+      noiseFilterType: 0
+      useFirstActiveLayerAsFilter: 1
+      nbOctave: 4
+      noiseOffset: {x: 23, y: 12, z: 43}
+      noiseStrenght: 0.7458857
+      noiseRoughness: 1.1456878
+      roughnessMultPerOctave: 1.7259157
+      noiseAmplitude: 0.3468516
+      amplitudeMultPerOctave: 0.6737249
+      minNoiseValue: 0.37011737
+      weightMultiplier: 1.5961411
+      voronoi_cellSize: 5
+      voronoi_inverse: 0
+    NoiseOffset: 0.3
+    NoiseStrenght: 0.3
+    biomeBlend: 0.273

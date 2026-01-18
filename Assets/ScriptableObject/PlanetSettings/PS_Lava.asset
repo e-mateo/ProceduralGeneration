@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47f75fe8e7599714b8cce1c9467a3cb2, type: 3}
+  m_Name: PS_Lava
+  m_EditorClassIdentifier: 
+  radius: 20
+  renderingSettings:
+    planetMaterial: {fileID: 2100000, guid: a50a4bb2418bfdc43be15fc2e309dbd3, type: 2}
+    textureResolution: 50
+    texture: {fileID: 0}
+    baseColor:
+      serializedVersion: 2
+      key0: {r: 0.16545655, g: 0.30599752, b: 0.6905249, a: 1}
+      key1: {r: 0.46140116, g: 0.50186414, b: 0.6804202, a: 1}
+      key2: {r: 0.60353917, g: 0.82096803, b: 0.98206043, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+  biomesSettings:
+  - noisesSettings:
+    - isActive: 1
+      noiseType: 0
+      noiseFilterType: 1
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 9
+      noiseOffset: {x: -626.1642, y: -586.5503, z: 752.20917}
+      noiseStrenght: 0.3477887
+      noiseRoughness: 1.221952
+      roughnessMultPerOctave: 1.7666944
+      noiseAmplitude: 0.36612648
+      amplitudeMultPerOctave: 0.7492817
+      minNoiseValue: 0.33636117
+      weightMultiplier: 0.91557133
+    startHeight: 0.63661647
+    gradient:
+      serializedVersion: 2
+      key0: {r: 0.733141, g: 0.8064426, b: 0.78963745, a: 1}
+      key1: {r: 0.9355657, g: 0.6710859, b: 0.33973947, a: 1}
+      key2: {r: 0.62253815, g: 0.010884286, b: 0.080619104, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 32768
+      ctime2: 65535
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: -1
+      m_NumColorKeys: 3
+      m_NumAlphaKeys: 2
+    tint: {r: 0, g: 0, b: 0, a: 0}
+    tintPercent: 0
+  biomeBlendSettings:
+    biomeNoiseSettings:
+      isActive: 1
+      noiseType: 0
+      noiseFilterType: 0
+      useFirstActiveLayerAsFilter: 0
+      nbOctave: 9
+      noiseOffset: {x: 2.8009665e+38, y: 5.4147574e+37, z: 1.912756e+37}
+      noiseStrenght: 0.55455387
+      noiseRoughness: 0.5708796
+      roughnessMultPerOctave: 1.6168462
+      noiseAmplitude: 0.31160945
+      amplitudeMultPerOctave: 0.7303209
+      minNoiseValue: 0.48930082
+      weightMultiplier: 1.2876999
+    NoiseOffset: 1
+    NoiseStrenght: 1
+    biomeBlend: 1

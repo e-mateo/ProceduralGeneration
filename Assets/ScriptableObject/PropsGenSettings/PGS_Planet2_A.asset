@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f6e9d47a3c1cc04db591fd1ef9720c8, type: 3}
+  m_Name: PGS_Planet2_A
+  m_EditorClassIdentifier: 
+  density: 40
+  XOffsetRangeUnitCube: {x: -0.2, y: 0.2}
+  YOffsetRangeUnitCube: {x: -0.2, y: 0.2}
+  poissonSamplingClasses:
+    minDistSameClass: 0.8
+    minDistOtherClass: 0.2
+  tiltRange: {x: 0, y: 35}
+  minHeightPercent: 0.01
+  maxHeightPercent: 0.265
+  AllignToGroundNormal: 0
+  RotationOffsetMin: {x: -10, y: -180, z: -10}
+  RotationOffsetMax: {x: 10, y: 180, z: 10}
+  UseUniformSize: 1
+  UniformScaleOffsetMultMin: 0.5
+  UniformScaleOffsetMultMax: 0.5
+  ScaleOffsetMultMin: {x: 0.1, y: 0.1, z: 0.1}
+  ScaleOffsetMultMax: {x: 0.2, y: 0.2, z: 0.2}
+  Offset: {x: 0, y: 0, z: 0}
+  propMeshes:
+  - gameObject: {fileID: 4093351480739286223, guid: 4df9e670bb3c36b4b81387e859e93d4a, type: 3}
+    mesh: {fileID: -840410010330293787, guid: 00ce6d6f824e50e44a4d245ae8a0b40a, type: 3}
+    material: {fileID: 2100000, guid: 0c2b8add5b7733843a6c16fb41325646, type: 2}
+    biomeID: 0
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 1
+  - gameObject: {fileID: 5700481387186843503, guid: 80c1305101746b543802285b180dd283, type: 3}
+    mesh: {fileID: -2488585167438335715, guid: ab703e35c4b7808479708aec5fd060b6, type: 3}
+    material: {fileID: 2100000, guid: 0c2b8add5b7733843a6c16fb41325646, type: 2}
+    biomeID: 0
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 1
+  - gameObject: {fileID: 5195130642784693445, guid: f5df276ca8db56049849b11899004d48, type: 3}
+    mesh: {fileID: -6013495205288010354, guid: 98000ac43d9a69f43b3fcd80b2afc8e7, type: 3}
+    material: {fileID: 2100000, guid: 0c2b8add5b7733843a6c16fb41325646, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.271
+  - gameObject: {fileID: 5532667143784636804, guid: 4901a59201491854c8893f398c2d0c48, type: 3}
+    mesh: {fileID: 7008599151196763739, guid: b68611ee626df1946bbdc5220df5e906, type: 3}
+    material: {fileID: 2100000, guid: 0c2b8add5b7733843a6c16fb41325646, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 1
+  - gameObject: {fileID: 1395144512976339487, guid: 787481964fc05da4684124e8aaa924ee, type: 3}
+    mesh: {fileID: 7849318192603785642, guid: 636e5d397017b52439bdcc726a921f3f, type: 3}
+    material: {fileID: 2100000, guid: 0c2b8add5b7733843a6c16fb41325646, type: 2}
+    biomeID: 1
+    castShadow: 1
+    probabiltyIfMultiplePropsAvailable: 0.218
+  useNoise: 1
+  propsNoise:
+  - isActive: 1
+    noiseType: 0
+    noiseFilterType: 0
+    useFirstActiveLayerAsFilter: 0
+    nbOctave: 3
+    noiseOffset: {x: 7.52, y: 0, z: -3.81}
+    noiseStrenght: 0.1
+    noiseRoughness: 1
+    roughnessMultPerOctave: 1.5
+    noiseAmplitude: 1
+    amplitudeMultPerOctave: 0.75
+    minNoiseValue: 0
+    weightMultiplier: 0
+    voronoi_cellSize: 0
+    voronoi_inverse: 0
+  minNoiseValue: 0.1
